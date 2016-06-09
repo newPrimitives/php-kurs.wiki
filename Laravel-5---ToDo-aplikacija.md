@@ -83,3 +83,31 @@ Unutar task controllera potrebno je definisati tri metode.
 
 Metoda index izvlaci iz baze sve unesene tasko-ve koristeci Eloquent klasu iz Laravel framework-a. 
  
+    public function create(Request $request) {
+		
+		$validator = Validator::make($request->all(), [
+            'name' => 'required|max:255',
+        ]);
+
+        if ($validator->fails()) {
+              return redirect('/')
+              ->withInput()
+              ->withErrors($validator);
+        }
+        
+        $task = new Task;
+        $task->name = $request->name;
+        $task->save();
+
+        return redirect('/');
+    }
+
+Metoda create kao parameter prima request objekat koji u sebi sadrzi informacije iz forme, validira input koristeci Validator klasu takodjer iz Laravel framework-a, upise podatke u bazu ukoliko nema errora ili ispise error poruku na ekran. 
+
+    public function delete($id) {
+		$task = Task::findOrFail($id);
+		$task->delete();
+        return redirect('/');
+    }
+
+Metoda delete kao parametar primi id task-a, pronadje ga u bazi i obrise ili u slucaju da task nije pronadjen ispise error poruku na ekran. 
