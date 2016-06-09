@@ -1,5 +1,5 @@
 # Dokumentacija TODO aplikacije iz Lekcije 14
-TODO aplikacija je zamisljena kao u Laravel framework i pokriva osnove stvari kao sto su instalacija composer-a, instalacija Laravel projekta, migracije, rute, blade, content layout, modele, controller-e, relacije izmedju modela te osnovnu CRUD funkcionalnost. 
+TODO aplikacija je zamisljena kao uvod u Laravel framework i pokriva osnove stvari kao sto su instalacija composer-a, instalacija Laravel projekta, migracije, rute, blade, content layout, modele, controller-e, relacije izmedju modela te osnovnu CRUD funkcionalnost. 
 
 ### Instalacija Composer-a 
 Composer je dependency manager za PHP, ekvivalent npm, Carthage-u, ili Bundleru. Composer sluzi za upravljanje svim bibliotekama unutar frameworka. Proces instalacije Composer-a zavisi od operativnog sistema koji se koristi i instrukcije za instalaciju se mogu pronaci na linku: https://getcomposer.org/doc/00-intro.md
