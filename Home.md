@@ -2,10 +2,16 @@
 TODO aplikacija je zamisljena kao u Laravel framework i pokriva osnove stvari kao sto su instalacija composer-a, instalacija Laravel projekta, migracije, rute, blade, content layout, modele, controller-e, relacije izmedju modela te osnovnu CRUD funkcionalnost. 
 
 ### Instalacija Composer-a 
-https://getcomposer.org/doc/00-intro.md
+Composer je dependency manager za PHP, ekvivalent npm, Carthage-u, ili Bundleru. Composer sluzi za upravljanje svim bibliotekama unutar frameworka. Proces instalacije Composer-a zavisi od operativnog sistema koji se koristi i instrukcije za instalaciju se mogu pronaci na linku: https://getcomposer.org/doc/00-intro.md
+Composer je prijeko potreban alat pri razvoju aplikacije u Laravel framework-u. 
 
 ### Instalacija Laravel projekta 
-composer create-project laravel/laravel blog "5.1.*"
+Koristeci prethodno instalirani Composer, unutar terminala(ili CommandPrompt-a) ukucati komandu: 
+
+    composer create-project laravel/laravel todo "5.1.*"
+
+
+Navedena komanda ce skinuti sve neophodne packag-e i library-e za Laravel i spasiti ih pod imenom "todo". Zadnji parameter specificira minimalnu verziju frameworka. 
 
 ### Podesavanje .env 
 
