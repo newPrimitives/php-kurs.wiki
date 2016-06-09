@@ -50,7 +50,9 @@ Izvrsavanje migracije se takodjer pokrece koristeci artisan komandu:
     php artisan migrate
 
 ### Modeli
-php artisan make:model Task
+Na slican nacin kao sto smo kreirali migraciju, koristeci artisan moguce je kreirati modele i controllere unutar Laravel frameworka. Benefit koristenja navedenih komandi jesu predefinisane stvari unutar samih klasa koje omogucavaju brzi development. Npr ukoliko se controller generise koristeci php artisan: create controller, kreirace se klasa sa svim CRUD metodama (index, create, destroy...). 
+
+     php artisan make:model Task
 
 ### Rute 
 /**
