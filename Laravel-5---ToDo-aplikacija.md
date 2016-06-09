@@ -115,9 +115,9 @@ Metoda delete kao parametar primi id task-a, pronadje ga u bazi i obrise ili u s
 ### Blade & HTML 
 Varijable iz controller-a se proslijede u view koristeci Blade, templating jezik koji omogucava koristenje for petlji, if uslova, te pozivanja PHP metoda. Takodjer, omogucava kreiranje template-a pa tako na vrlo jednostavan nacin dijelovi koda kao sto je HTML head se mogu napisati samo jednom i iskoristiti na svakom view-u. Jos jedna prakticna primjena Blade-a su tzv, sekcije, tacnije dijelovi koda koji se mogu ubaciti u neki view. U primjeru ToDo aplikacije error poruka je napisana u formi sekcije te importovana u glavni task.blade.php view. 
 
-   @extends('layouts.app')
-
-   @section('content')
+    @extends('layouts.app')
+ 
+    @section('content')
 
     <div class="panel-body">
         <!-- Display Validation Errors -->
@@ -189,6 +189,6 @@ Varijable iz controller-a se proslijede u view koristeci Blade, templating jezik
             </div>
         </div>
     @endif
- @endsection
+   @endsection
 
 
