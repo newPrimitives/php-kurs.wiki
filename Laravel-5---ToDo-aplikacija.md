@@ -189,6 +189,6 @@ Varijable iz controller-a se proslijede u view koristeci Blade, templating jezik
             </div>
         </div>
     @endif
-   @endsection
+    @endsection
 
 
