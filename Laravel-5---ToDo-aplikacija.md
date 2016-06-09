@@ -14,7 +14,14 @@ Koristeci prethodno instalirani Composer, unutar terminala(ili CommandPrompt-a) 
 Navedena komanda ce skinuti sve neophodne packag-e i library-e za Laravel i spasiti ih pod imenom "todo". Zadnji parameter specificira minimalnu verziju frameworka. 
 
 ### Podesavanje .env 
+ENV file unutar Laravel Frameworka sluzi za modifikaciju default-nih postavki bez da se mijenja kod unutar Laravel config fajlova. Uzimajuci u obzir da se .env fajl gotovo uvijek nalazi u .gitignore listi nemoguce je da dodje do konflikta ukoliko na aplikaciji radi vise od clanova tima. Takodjer originalni kod se ne mijenja sto smanjuje prostor za potencijalne bug-ove. Linije koje je potrebno dodati u .env file a koji se ticu ToDo aplikacije su: 
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_DATABASE=todo
+    DB_USERNAME=root
+    DB_PASSWORD=root   
 
+Navedenim modifikacijama definisemo tip baze, username, host, password i ime baze. 
 
 ### Migracije i databaza 
 php artisan make:migration create_tasks_table --create=tasks
