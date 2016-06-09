@@ -70,4 +70,16 @@ Rute definisemo unutar routes.php file-a.
 
 Definisane rute trenutno pokazuju na controller koji jos uvijek nije napravljen, sto je naredni korak. 
 
-### Blade template 
+### TaskController
+Unutar task controllera potrebno je definisati tri metode.
+
+    public function index () {
+        $tasks = Task::orderBy('created_at', 'asc')->get();
+
+        return view('tasks', [
+      		'tasks' => $tasks
+        ]);
+    }
+
+Metoda index izvlaci iz baze sve unesene tasko-ve koristeci Eloquent klasu iz Laravel framework-a. 
+ 
