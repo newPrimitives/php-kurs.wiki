@@ -55,27 +55,19 @@ Na slican nacin kao sto smo kreirali migraciju, koristeci artisan moguce je krei
      php artisan make:model Task
 
 ### Rute 
-/**
-	 * Show Task Dashboard
-	 */
-    Route::get('/', function () {
-        return view('tasks');
-    });
+Laravel ima vrlo jednostavan routing sistem. Za potrebe ToDo aplikacije potrebno je da registrujemo 3 rute: 
+* Home ruta, koja prikazuje sve taskove
+* Create ruta, koja ce obavljati posao upisa novog task-a u bazu
+* Delete ruta, koja ce obavljati posao brisanja rute iz baze
 
-    /**
-     * Add New Task
-     */
-    Route::post('/task', function (Request $request) {
-        //
-    });
+Rute definisemo unutar routes.php file-a. 
 
-    /**
-     * Delete Task
-     */
-    Route::delete('/task/{task}', function (Task $task) {
-        //
-    });
+    Route::get('/', ['uses' => 'TaskController@index', 'as' =>'showTasks']);
 
-php artisan route:list
+    Route::post('/task', ['uses' => 'TaskController@create', 'as' =>'createTasks']);
+
+    Route::delete('/task/{task}/delete', ['uses' => 'TaskController@delete', 'as' =>'deleteTasks']);
+
+Definisane rute trenutno pokazuju na controller koji jos uvijek nije napravljen, sto je naredni korak. 
 
 ### Blade template 
