@@ -42,10 +42,12 @@ Kreirana migracija ce se naci u folderu database/migrations. Laravel je predefin
 
     public function down()
     {
-        Schema::drop('users');
+        Schema::drop('tasks');
     }
 
-php artisan migrate
+Izvrsavanje migracije se takodjer pokrece koristeci artisan komandu:
+
+    php artisan migrate
 
 ### Modeli
 php artisan make:model Task
