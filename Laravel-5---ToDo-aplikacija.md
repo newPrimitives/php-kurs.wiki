@@ -25,17 +25,25 @@ ENV file unutar Laravel Frameworka sluzi za modifikaciju default-nih postavki be
 Navedenim modifikacijama definisemo tip baze, username, host, password i ime baze. 
 
 ### Migracije i databaza 
-php artisan make:migration create_tasks_table --create=tasks
+Migracije u Laravel framework-u sluze kao version control za databazu. Koristeci artisan komandu make:migration Laravel automatski kreira migraciju sa jedinstvenim imenom koristeci timestamp. 
+ 
+    php artisan make:migration create_tasks_table --create=tasks
 
+Kreirana migracija ce se naci u folderu database/migrations. Laravel je predefinisao odredjene kolone za tabelu kao sto su id i timestamp. Za potrebe ToDo aplikacije tabela Task treba da ima property name koji je tip string. Kompletan kod migracije: 
 
-public function up()
-{
-    Schema::create('tasks', function (Blueprint $table) {
-        $table->increments('id');
-        $table->string('name');
-        $table->timestamps();
-    });
-}
+    public function up()
+    {
+        Schema::create('tasks', function (Blueprint $table) {
+            $table->increments('id');
+            $table->string('name');
+            $table->timestamps();
+        });
+    }
+
+    public function down()
+    {
+        Schema::drop('users');
+    }
 
 php artisan migrate
 
